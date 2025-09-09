@@ -1,2 +1,15 @@
 # TO-DO-LIST
-*Funcionalidade:*  - Ao clicar no botão "Adicionar", uma nova tarefa é adicionada à lista. - Ao clicar em uma tarefa, ela é marcada como concluída (com um risco no texto). - Ao clicar no botão "Remover" ao lado de uma tarefa, ela é removida da lista.
+<!DOCTYPE html>
+<html>
+<head>
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>To-Do List</h1>
+  <input id="nova-tarefa" type="text" placeholder="Adicionar nova tarefa">
+  <button id="adicionar">Adicionar</button>
+  <ul id="lista-tarefas"></ul>
+  <script src="script.js"></script>
+</body>
+</html>
